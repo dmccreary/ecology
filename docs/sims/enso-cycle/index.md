@@ -1,9 +1,9 @@
 ---
 title: ENSO Cycle Interactive
 description: Interactive p5.js visualization showing how trade winds, ocean temperatures, and atmospheric circulation interact during Normal, El Nino, and La Nina phases.
-image: /sims/enso-cycle/enso-cycle.png
-og:image: /sims/enso-cycle/enso-cycle.png
-twitter:image: /sims/enso-cycle/enso-cycle.png
+image: sims/enso-cycle/enso-cycle.png
+og:image: sims/enso-cycle/enso-cycle.png
+twitter:image: sims/enso-cycle/enso-cycle.png
 social:
    cards: false
 quality_score: 79

@@ -1,9 +1,9 @@
 ---
 title: Adaptive Management Cycle
 description: Implement the adaptive management cycle by making decisions in ecological management scenarios.
-image: /sims/adaptive-management-cycle/adaptive-management-cycle.png
-og:image: /sims/adaptive-management-cycle/adaptive-management-cycle.png
-twitter:image: /sims/adaptive-management-cycle/adaptive-management-cycle.png
+image: sims/adaptive-management-cycle/adaptive-management-cycle.png
+og:image: sims/adaptive-management-cycle/adaptive-management-cycle.png
+twitter:image: sims/adaptive-management-cycle/adaptive-management-cycle.png
 social:
    cards: false
 quality_score: 82

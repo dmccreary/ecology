@@ -1,9 +1,9 @@
 ---
 title: The River That Caught Fire - The Cuyahoga and the Birth of the EPA
 description: A graphic-novel story of how a burning river became the symbol of American environmental neglect and sparked the creation of the EPA, the Clean Water Act, and the modern environmental movement.
-image: /stories/cuyahoga-river/cover.png
-og:image: /stories/cuyahoga-river/cover.png
-twitter:image: /stories/cuyahoga-river/cover.png
+image: stories/cuyahoga-river/cover.png
+og:image: stories/cuyahoga-river/cover.png
+twitter:image: stories/cuyahoga-river/cover.png
 social:
    cards: false
 ---

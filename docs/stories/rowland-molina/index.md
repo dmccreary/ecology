@@ -1,9 +1,9 @@
 ---
 title: The Ozone Detectives - Sherwood Rowland and Mario Molina
 description: A graphic-novel story of how a senior chemist and his young postdoc traced invisible chemicals to the edge of space, predicted a global catastrophe, fought an industry campaign to silence them, and proved that international cooperation can save the world.
-image: /stories/rowland-molina/cover.png
-og:image: /stories/rowland-molina/cover.png
-twitter:image: /stories/rowland-molina/cover.png
+image: stories/rowland-molina/cover.png
+og:image: stories/rowland-molina/cover.png
+twitter:image: stories/rowland-molina/cover.png
 social:
    cards: false
 ---

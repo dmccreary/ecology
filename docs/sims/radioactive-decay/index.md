@@ -1,9 +1,9 @@
 ---
 title: Radioactive Decay Simulator
 description: Interactive p5.js MicroSim visualizing exponential decay of radioactive atoms with adjustable half-life and real-time decay curve plotting.
-image: /sims/radioactive-decay/radioactive-decay.png
-og:image: /sims/radioactive-decay/radioactive-decay.png
-twitter:image: /sims/radioactive-decay/radioactive-decay.png
+image: sims/radioactive-decay/radioactive-decay.png
+og:image: sims/radioactive-decay/radioactive-decay.png
+twitter:image: sims/radioactive-decay/radioactive-decay.png
 social:
    cards: false
 quality_score: 75

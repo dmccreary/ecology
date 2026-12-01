@@ -1,9 +1,9 @@
 ---
 title: Water Properties and Ecological Importance
 description: Interactive diagram showing five key properties of water with hover-to-reveal ecological connections, a central H2O molecule, and a quiz mode.
-image: /sims/water-properties-ecology/water-properties-ecology.png
-og:image: /sims/water-properties-ecology/water-properties-ecology.png
-twitter:image: /sims/water-properties-ecology/water-properties-ecology.png
+image: sims/water-properties-ecology/water-properties-ecology.png
+og:image: sims/water-properties-ecology/water-properties-ecology.png
+twitter:image: sims/water-properties-ecology/water-properties-ecology.png
 social:
    cards: false
 quality_score: 77

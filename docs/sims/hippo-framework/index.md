@@ -1,9 +1,9 @@
 ---
 title: HIPPO Threat Interaction Web
 description: Explore the five HIPPO threats to biodiversity and analyze how they interact using species case studies.
-image: /sims/hippo-framework/hippo-framework.png
-og:image: /sims/hippo-framework/hippo-framework.png
-twitter:image: /sims/hippo-framework/hippo-framework.png
+image: sims/hippo-framework/hippo-framework.png
+og:image: sims/hippo-framework/hippo-framework.png
+twitter:image: sims/hippo-framework/hippo-framework.png
 social:
    cards: false
 quality_score: 77

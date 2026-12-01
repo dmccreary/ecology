@@ -1,9 +1,9 @@
 ---
 title: Demographic Transition Model
 description: Interactive p5.js MicroSim showing how birth rates, death rates, and total population change through the four stages of demographic transition with real country examples.
-image: /sims/demographic-transition/demographic-transition.png
-og:image: /sims/demographic-transition/demographic-transition.png
-twitter:image: /sims/demographic-transition/demographic-transition.png
+image: sims/demographic-transition/demographic-transition.png
+og:image: sims/demographic-transition/demographic-transition.png
+twitter:image: sims/demographic-transition/demographic-transition.png
 social:
    cards: false
 quality_score: 82

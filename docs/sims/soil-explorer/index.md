@@ -1,9 +1,9 @@
 ---
 title: Soil Horizons and Texture Explorer
 description: Interactive p5.js MicroSim with split-screen soil profile horizons and texture triangle for classifying soil types.
-image: /sims/soil-explorer/soil-explorer.png
-og:image: /sims/soil-explorer/soil-explorer.png
-twitter:image: /sims/soil-explorer/soil-explorer.png
+image: sims/soil-explorer/soil-explorer.png
+og:image: sims/soil-explorer/soil-explorer.png
+twitter:image: sims/soil-explorer/soil-explorer.png
 social:
    cards: false
 quality_score: 81

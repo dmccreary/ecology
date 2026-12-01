@@ -1,9 +1,9 @@
 ---
 title: The Vault at the End of the World — Cary Fowler
 description: A graphic-novel story of how a Tennessee farm boy spent decades persuading the world to build an indestructible Arctic seed vault — humanity's ultimate insurance policy against the loss of crop genetic diversity.
-image: /stories/cary-fowler/cover.png
-og:image: /stories/cary-fowler/cover.png
-twitter:image: /stories/cary-fowler/cover.png
+image: stories/cary-fowler/cover.png
+og:image: stories/cary-fowler/cover.png
+twitter:image: stories/cary-fowler/cover.png
 social:
    cards: false
 ---

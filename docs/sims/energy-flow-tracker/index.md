@@ -1,9 +1,9 @@
 ---
 title: Energy Flow Tracker
 description: Interactive p5.js animated simulation tracing energy through a food chain with branching losses to respiration, waste, and transfer at each trophic level.
-image: /sims/energy-flow-tracker/energy-flow-tracker.png
-og:image: /sims/energy-flow-tracker/energy-flow-tracker.png
-twitter:image: /sims/energy-flow-tracker/energy-flow-tracker.png
+image: sims/energy-flow-tracker/energy-flow-tracker.png
+og:image: sims/energy-flow-tracker/energy-flow-tracker.png
+twitter:image: sims/energy-flow-tracker/energy-flow-tracker.png
 social:
    cards: false
 quality_score: 82

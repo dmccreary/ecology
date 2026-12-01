@@ -1,9 +1,9 @@
 ---
 title: Wolves, Rivers, and Trophic Cascades — The Yellowstone Story
 description: How the removal and return of wolves reshaped an entire ecosystem — the most famous trophic cascade in ecological history.
-image: /stories/yellowstone-wolves/cover.png
-og:image: /stories/yellowstone-wolves/cover.png
-twitter:image: /stories/yellowstone-wolves/cover.png
+image: stories/yellowstone-wolves/cover.png
+og:image: stories/yellowstone-wolves/cover.png
+twitter:image: stories/yellowstone-wolves/cover.png
 social:
    cards: false
 ---

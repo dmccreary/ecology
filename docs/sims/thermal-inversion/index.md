@@ -1,9 +1,9 @@
 ---
 title: Thermal Inversion Simulator
 description: Split-screen particle simulation comparing normal atmospheric conditions with thermal inversion, showing how pollutants accumulate when trapped by a warm air layer.
-image: /sims/thermal-inversion/thermal-inversion.png
-og:image: /sims/thermal-inversion/thermal-inversion.png
-twitter:image: /sims/thermal-inversion/thermal-inversion.png
+image: sims/thermal-inversion/thermal-inversion.png
+og:image: sims/thermal-inversion/thermal-inversion.png
+twitter:image: sims/thermal-inversion/thermal-inversion.png
 social:
    cards: false
 quality_score: 80

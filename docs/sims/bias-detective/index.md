@@ -1,9 +1,9 @@
 ---
 title: Cognitive Bias Detective
 description: Detect cognitive biases and logical fallacies in environmental arguments through gamified practice.
-image: /sims/bias-detective/bias-detective.png
-og:image: /sims/bias-detective/bias-detective.png
-twitter:image: /sims/bias-detective/bias-detective.png
+image: sims/bias-detective/bias-detective.png
+og:image: sims/bias-detective/bias-detective.png
+twitter:image: sims/bias-detective/bias-detective.png
 social:
    cards: false
 quality_score: 82

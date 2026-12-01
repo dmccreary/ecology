@@ -1,9 +1,9 @@
 ---
 title: The Hydrologic Cycle
 description: Animated landscape showing water moving through evaporation, precipitation, runoff, and groundwater with adjustable solar energy and vegetation.
-image: /sims/hydrologic-cycle/hydrologic-cycle.png
-og:image: /sims/hydrologic-cycle/hydrologic-cycle.png
-twitter:image: /sims/hydrologic-cycle/hydrologic-cycle.png
+image: sims/hydrologic-cycle/hydrologic-cycle.png
+og:image: sims/hydrologic-cycle/hydrologic-cycle.png
+twitter:image: sims/hydrologic-cycle/hydrologic-cycle.png
 social:
    cards: false
 quality_score: 78

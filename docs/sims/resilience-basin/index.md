@@ -1,9 +1,9 @@
 ---
 title: Resilience Ball-in-Basin Model
 description: Interactive p5.js MicroSim demonstrating ecosystem resilience and regime shifts using the ball-in-basin metaphor with adjustable disturbance and resilience.
-image: /sims/resilience-basin/resilience-basin.png
-og:image: /sims/resilience-basin/resilience-basin.png
-twitter:image: /sims/resilience-basin/resilience-basin.png
+image: sims/resilience-basin/resilience-basin.png
+og:image: sims/resilience-basin/resilience-basin.png
+twitter:image: sims/resilience-basin/resilience-basin.png
 social:
    cards: false
 quality_score: 83

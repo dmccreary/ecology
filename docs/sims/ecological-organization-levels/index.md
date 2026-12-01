@@ -1,9 +1,9 @@
 ---
 title: Levels of Ecological Organization
 description: Interactive p5.js step-through diagram showing the six levels of ecological organization from individual to biosphere, with examples and emergent properties at each level.
-image: /sims/ecological-organization-levels/ecological-organization-levels.png
-og:image: /sims/ecological-organization-levels/ecological-organization-levels.png
-twitter:image: /sims/ecological-organization-levels/ecological-organization-levels.png
+image: sims/ecological-organization-levels/ecological-organization-levels.png
+og:image: sims/ecological-organization-levels/ecological-organization-levels.png
+twitter:image: sims/ecological-organization-levels/ecological-organization-levels.png
 social:
    cards: false
 quality_score: 83

@@ -1,9 +1,9 @@
 ---
 title: Ocean Impacts Dashboard
 description: Interactive Chart.js dashboard with four synchronized panels showing ocean temperature, pH, sea level, and coral bleaching trends from 1880 to 2025.
-image: /sims/ocean-impacts/ocean-impacts.png
-og:image: /sims/ocean-impacts/ocean-impacts.png
-twitter:image: /sims/ocean-impacts/ocean-impacts.png
+image: sims/ocean-impacts/ocean-impacts.png
+og:image: sims/ocean-impacts/ocean-impacts.png
+twitter:image: sims/ocean-impacts/ocean-impacts.png
 social:
    cards: false
 quality_score: 81

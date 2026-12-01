@@ -1,9 +1,9 @@
 ---
 title: Climate Solutions Pathway
 description: Interactive simulation where students activate and combine climate solutions across energy, transport, land use, industry, and policy to see projected temperature outcomes.
-image: /sims/climate-solutions/climate-solutions.png
-og:image: /sims/climate-solutions/climate-solutions.png
-twitter:image: /sims/climate-solutions/climate-solutions.png
+image: sims/climate-solutions/climate-solutions.png
+og:image: sims/climate-solutions/climate-solutions.png
+twitter:image: sims/climate-solutions/climate-solutions.png
 social:
    cards: false
 quality_score: 80

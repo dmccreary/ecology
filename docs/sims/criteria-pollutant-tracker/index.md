@@ -1,9 +1,9 @@
 ---
 title: Criteria Air Pollutants Source-to-Impact Tracker
 description: Interactive vis-network diagram tracing six EPA criteria air pollutants from their sources through atmospheric chemistry to health and environmental impacts.
-image: /sims/criteria-pollutant-tracker/criteria-pollutant-tracker.png
-og:image: /sims/criteria-pollutant-tracker/criteria-pollutant-tracker.png
-twitter:image: /sims/criteria-pollutant-tracker/criteria-pollutant-tracker.png
+image: sims/criteria-pollutant-tracker/criteria-pollutant-tracker.png
+og:image: sims/criteria-pollutant-tracker/criteria-pollutant-tracker.png
+twitter:image: sims/criteria-pollutant-tracker/criteria-pollutant-tracker.png
 social:
    cards: false
 quality_score: 78

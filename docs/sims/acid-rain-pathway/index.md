@@ -1,9 +1,9 @@
 ---
 title: Acid Rain Formation and Impact Pathway
 description: Trace SO2 and NOx emissions through atmospheric chemistry to acid deposition and ecological damage.
-image: /sims/acid-rain-pathway/acid-rain-pathway.png
-og:image: /sims/acid-rain-pathway/acid-rain-pathway.png
-twitter:image: /sims/acid-rain-pathway/acid-rain-pathway.png
+image: sims/acid-rain-pathway/acid-rain-pathway.png
+og:image: sims/acid-rain-pathway/acid-rain-pathway.png
+twitter:image: sims/acid-rain-pathway/acid-rain-pathway.png
 social:
    cards: false
 quality_score: 80

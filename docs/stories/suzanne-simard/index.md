@@ -1,9 +1,9 @@
 ---
 title: The Wood Wide Web - Suzanne Simard
 description: A graphic-novel story of how a forestry researcher in British Columbia proved that trees share nutrients through underground fungal networks — revealing forests as cooperative communities and forever changing how we understand forest ecology.
-image: /stories/suzanne-simard/cover.png
-og:image: /stories/suzanne-simard/cover.png
-twitter:image: /stories/suzanne-simard/cover.png
+image: stories/suzanne-simard/cover.png
+og:image: stories/suzanne-simard/cover.png
+twitter:image: stories/suzanne-simard/cover.png
 social:
    cards: false
 ---

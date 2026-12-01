@@ -1,9 +1,9 @@
 ---
 title: The Man Who Watched Worms — Charles Darwin's Last Experiment
 description: A graphic-novel story of how Charles Darwin spent forty years studying earthworms and proved that the smallest, slowest creatures on Earth are its greatest landscape architects.
-image: /stories/darwins-earthworms/cover.png
-og:image: /stories/darwins-earthworms/cover.png
-twitter:image: /stories/darwins-earthworms/cover.png
+image: stories/darwins-earthworms/cover.png
+og:image: stories/darwins-earthworms/cover.png
+twitter:image: stories/darwins-earthworms/cover.png
 social:
    cards: false
 ---

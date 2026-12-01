@@ -1,9 +1,9 @@
 ---
 title: Photosynthesis and Cellular Respiration Cycle
 description: Interactive p5.js step-through animation showing how photosynthesis and cellular respiration form a complementary cycle, tracing CO2, O2, glucose, and water between producers and consumers.
-image: /sims/photosynthesis-respiration-cycle/photosynthesis-respiration-cycle.png
-og:image: /sims/photosynthesis-respiration-cycle/photosynthesis-respiration-cycle.png
-twitter:image: /sims/photosynthesis-respiration-cycle/photosynthesis-respiration-cycle.png
+image: sims/photosynthesis-respiration-cycle/photosynthesis-respiration-cycle.png
+og:image: sims/photosynthesis-respiration-cycle/photosynthesis-respiration-cycle.png
+twitter:image: sims/photosynthesis-respiration-cycle/photosynthesis-respiration-cycle.png
 social:
    cards: false
 quality_score: 82

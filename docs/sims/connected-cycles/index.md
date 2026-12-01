@@ -1,9 +1,9 @@
 ---
 title: Interconnected Biogeochemical Cycles
 description: Interactive vis-network diagram showing how the carbon, nitrogen, phosphorus, and water cycles are linked through shared ecological processes like decomposition, runoff, and plant growth.
-image: /sims/connected-cycles/connected-cycles.png
-og:image: /sims/connected-cycles/connected-cycles.png
-twitter:image: /sims/connected-cycles/connected-cycles.png
+image: sims/connected-cycles/connected-cycles.png
+og:image: sims/connected-cycles/connected-cycles.png
+twitter:image: sims/connected-cycles/connected-cycles.png
 social:
    cards: false
 quality_score: 77

@@ -1,9 +1,9 @@
 ---
 title: Ocean Zones Interactive
 description: Interactive p5.js vertical cross-section of the ocean from surface to 6000m, showing physical conditions and representative organisms at each depth zone.
-image: /sims/ocean-zones/ocean-zones.png
-og:image: /sims/ocean-zones/ocean-zones.png
-twitter:image: /sims/ocean-zones/ocean-zones.png
+image: sims/ocean-zones/ocean-zones.png
+og:image: sims/ocean-zones/ocean-zones.png
+twitter:image: sims/ocean-zones/ocean-zones.png
 social:
    cards: false
 quality_score: 79

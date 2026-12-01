@@ -1,9 +1,9 @@
 ---
 title: Sample Size Effect on Reliability
 description: Interactive p5.js MicroSim demonstrating how sample size affects the reliability of ecological sampling estimates through repeated sampling visualization.
-image: /sims/sample-size-effect/sample-size-effect.png
-og:image: /sims/sample-size-effect/sample-size-effect.png
-twitter:image: /sims/sample-size-effect/sample-size-effect.png
+image: sims/sample-size-effect/sample-size-effect.png
+og:image: sims/sample-size-effect/sample-size-effect.png
+twitter:image: sims/sample-size-effect/sample-size-effect.png
 social:
    cards: false
 quality_score: 78

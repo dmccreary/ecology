@@ -1,9 +1,9 @@
 ---
 title: Interactive Food Web Builder
 description: Build a temperate forest food web by connecting organisms with feeding relationships, then test trophic cascades by removing species.
-image: /sims/food-web-builder/food-web-builder.png
-og:image: /sims/food-web-builder/food-web-builder.png
-twitter:image: /sims/food-web-builder/food-web-builder.png
+image: sims/food-web-builder/food-web-builder.png
+og:image: sims/food-web-builder/food-web-builder.png
+twitter:image: sims/food-web-builder/food-web-builder.png
 social:
    cards: false
 quality_score: 78

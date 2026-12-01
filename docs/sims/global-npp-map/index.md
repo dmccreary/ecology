@@ -1,9 +1,9 @@
 ---
 title: Global NPP Heatmap
 description: Compare net primary productivity across biomes using an interactive heatmap with per-square-meter and total contribution views.
-image: /sims/global-npp-map/global-npp-map.png
-og:image: /sims/global-npp-map/global-npp-map.png
-twitter:image: /sims/global-npp-map/global-npp-map.png
+image: sims/global-npp-map/global-npp-map.png
+og:image: sims/global-npp-map/global-npp-map.png
+twitter:image: sims/global-npp-map/global-npp-map.png
 social:
    cards: false
 quality_score: 80

@@ -1,9 +1,9 @@
 ---
 title: Island Biogeography Simulator
 description: Interactive p5.js simulation demonstrating how island size and distance from mainland affect species richness through immigration and extinction dynamics.
-image: /sims/island-biogeography/island-biogeography.png
-og:image: /sims/island-biogeography/island-biogeography.png
-twitter:image: /sims/island-biogeography/island-biogeography.png
+image: sims/island-biogeography/island-biogeography.png
+og:image: sims/island-biogeography/island-biogeography.png
+twitter:image: sims/island-biogeography/island-biogeography.png
 social:
    cards: false
 quality_score: 82

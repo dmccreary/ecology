@@ -1,9 +1,9 @@
 ---
 title: Solar Energy Budget
 description: Interactive Sankey diagram showing how solar energy flows from the sun through the atmosphere to producers, with adjustable cloud cover.
-image: /sims/solar-energy-budget/solar-energy-budget.png
-og:image: /sims/solar-energy-budget/solar-energy-budget.png
-twitter:image: /sims/solar-energy-budget/solar-energy-budget.png
+image: sims/solar-energy-budget/solar-energy-budget.png
+og:image: sims/solar-energy-budget/solar-energy-budget.png
+twitter:image: sims/solar-energy-budget/solar-energy-budget.png
 social:
    cards: false
 quality_score: 78

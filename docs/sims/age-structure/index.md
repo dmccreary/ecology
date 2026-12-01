@@ -1,9 +1,9 @@
 ---
 title: Age Structure Diagram Explorer
 description: Interpret population pyramids to predict demographic trends for 10 countries with compare mode.
-image: /sims/age-structure/age-structure.png
-og:image: /sims/age-structure/age-structure.png
-twitter:image: /sims/age-structure/age-structure.png
+image: sims/age-structure/age-structure.png
+og:image: sims/age-structure/age-structure.png
+twitter:image: sims/age-structure/age-structure.png
 social:
    cards: false
 quality_score: 83

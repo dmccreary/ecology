@@ -1,9 +1,9 @@
 ---
 title: Solar Radiation and Albedo Simulator
 description: Interactive p5.js MicroSim demonstrating how surface albedo affects energy absorption, temperature, and climate feedback loops.
-image: /sims/solar-albedo/solar-albedo.png
-og:image: /sims/solar-albedo/solar-albedo.png
-twitter:image: /sims/solar-albedo/solar-albedo.png
+image: sims/solar-albedo/solar-albedo.png
+og:image: sims/solar-albedo/solar-albedo.png
+twitter:image: sims/solar-albedo/solar-albedo.png
 social:
    cards: false
 quality_score: 79

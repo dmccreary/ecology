@@ -1,9 +1,9 @@
 ---
 title: Survivorship Curve Explorer
 description: Interactive graph comparing Type I, II, and III survivorship curves with real species data overlays and hover-to-reveal demographic details.
-image: /sims/survivorship-curves/survivorship-curves.png
-og:image: /sims/survivorship-curves/survivorship-curves.png
-twitter:image: /sims/survivorship-curves/survivorship-curves.png
+image: sims/survivorship-curves/survivorship-curves.png
+og:image: sims/survivorship-curves/survivorship-curves.png
+twitter:image: sims/survivorship-curves/survivorship-curves.png
 social:
    cards: false
 quality_score: 82

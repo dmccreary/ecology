@@ -1,9 +1,9 @@
 ---
 title: Measuring the Invisible - Charles David Keeling
 description: A graphic-novel story of how a meticulous chemist spent forty-seven years measuring CO2 on a Hawaiian volcano and produced the most important graph in climate science.
-image: /stories/charles-keeling/cover.png
-og:image: /stories/charles-keeling/cover.png
-twitter:image: /stories/charles-keeling/cover.png
+image: stories/charles-keeling/cover.png
+og:image: stories/charles-keeling/cover.png
+twitter:image: stories/charles-keeling/cover.png
 social:
    cards: false
 ---

@@ -1,9 +1,9 @@
 ---
 title: Urban Heat Island Profile
 description: Interactive cross-section visualization showing how urban land cover creates temperature differences, with tools to add trees, green roofs, and reflective surfaces.
-image: /sims/urban-heat-island/urban-heat-island.png
-og:image: /sims/urban-heat-island/urban-heat-island.png
-twitter:image: /sims/urban-heat-island/urban-heat-island.png
+image: sims/urban-heat-island/urban-heat-island.png
+og:image: sims/urban-heat-island/urban-heat-island.png
+twitter:image: sims/urban-heat-island/urban-heat-island.png
 social:
    cards: false
 quality_score: 81

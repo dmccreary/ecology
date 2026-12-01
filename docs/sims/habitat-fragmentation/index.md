@@ -1,9 +1,9 @@
 ---
 title: Habitat Fragmentation Simulator
 description: Convert habitat cells to developed land and observe how fragmentation reduces populations, creates edge effects, and isolates wildlife.
-image: /sims/habitat-fragmentation/habitat-fragmentation.png
-og:image: /sims/habitat-fragmentation/habitat-fragmentation.png
-twitter:image: /sims/habitat-fragmentation/habitat-fragmentation.png
+image: sims/habitat-fragmentation/habitat-fragmentation.png
+og:image: sims/habitat-fragmentation/habitat-fragmentation.png
+twitter:image: sims/habitat-fragmentation/habitat-fragmentation.png
 social:
    cards: false
 quality_score: 83

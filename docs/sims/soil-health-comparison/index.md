@@ -1,9 +1,9 @@
 ---
 title: "Soil Health Comparison: Tillage Methods"
 description: Interactive p5.js MicroSim comparing the long-term effects of conventional tillage vs. no-till farming on soil health indicators over 20 simulated years.
-image: /sims/soil-health-comparison/soil-health-comparison.png
-og:image: /sims/soil-health-comparison/soil-health-comparison.png
-twitter:image: /sims/soil-health-comparison/soil-health-comparison.png
+image: sims/soil-health-comparison/soil-health-comparison.png
+og:image: sims/soil-health-comparison/soil-health-comparison.png
+twitter:image: sims/soil-health-comparison/soil-health-comparison.png
 social:
    cards: false
 quality_score: 84

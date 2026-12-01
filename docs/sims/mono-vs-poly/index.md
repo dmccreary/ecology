@@ -1,9 +1,9 @@
 ---
 title: Monoculture vs. Polyculture Ecosystem Comparison
 description: Interactive p5.js split-screen simulation comparing pest spread, drought resilience, and long-term yield stability in monoculture versus polyculture farming systems.
-image: /sims/mono-vs-poly/mono-vs-poly.png
-og:image: /sims/mono-vs-poly/mono-vs-poly.png
-twitter:image: /sims/mono-vs-poly/mono-vs-poly.png
+image: sims/mono-vs-poly/mono-vs-poly.png
+og:image: sims/mono-vs-poly/mono-vs-poly.png
+twitter:image: sims/mono-vs-poly/mono-vs-poly.png
 social:
    cards: false
 quality_score: 80

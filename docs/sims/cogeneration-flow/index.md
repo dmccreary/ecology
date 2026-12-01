@@ -1,9 +1,9 @@
 ---
 title: Cogeneration System Flow
 description: Interactive vis-network flow diagram comparing conventional separate generation (56% efficient) with combined heat and power cogeneration (85% efficient).
-image: /sims/cogeneration-flow/cogeneration-flow.png
-og:image: /sims/cogeneration-flow/cogeneration-flow.png
-twitter:image: /sims/cogeneration-flow/cogeneration-flow.png
+image: sims/cogeneration-flow/cogeneration-flow.png
+og:image: sims/cogeneration-flow/cogeneration-flow.png
+twitter:image: sims/cogeneration-flow/cogeneration-flow.png
 social:
    cards: false
 quality_score: 76

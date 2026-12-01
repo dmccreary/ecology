@@ -1,9 +1,9 @@
 ---
 title: Phosphorus Runoff and Eutrophication
 description: Interactive p5.js simulation showing how fertilizer application rates drive phosphorus runoff, algal blooms, oxygen depletion, and fish kills in a connected farm-to-lake system.
-image: /sims/phosphorus-runoff/phosphorus-runoff.png
-og:image: /sims/phosphorus-runoff/phosphorus-runoff.png
-twitter:image: /sims/phosphorus-runoff/phosphorus-runoff.png
+image: sims/phosphorus-runoff/phosphorus-runoff.png
+og:image: sims/phosphorus-runoff/phosphorus-runoff.png
+twitter:image: sims/phosphorus-runoff/phosphorus-runoff.png
 social:
    cards: false
 quality_score: 84

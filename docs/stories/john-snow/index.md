@@ -1,9 +1,9 @@
 ---
 title: The Ghost Map - John Snow
 description: A graphic-novel story of how a Victorian physician mapped cholera deaths on a London street grid, traced the epidemic to a single contaminated water pump, and founded the science of epidemiology — defeating the miasma theory with nothing but data and shoe leather.
-image: /stories/john-snow/cover.png
-og:image: /stories/john-snow/cover.png
-twitter:image: /stories/john-snow/cover.png
+image: stories/john-snow/cover.png
+og:image: stories/john-snow/cover.png
+twitter:image: stories/john-snow/cover.png
 social:
    cards: false
 ---

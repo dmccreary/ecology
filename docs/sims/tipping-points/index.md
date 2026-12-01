@@ -1,9 +1,9 @@
 ---
 title: Tipping Points Explorer
 description: Interactive stability landscape showing how increasing global temperature triggers successive climate tipping points with nonlinear system responses and hysteresis.
-image: /sims/tipping-points/tipping-points.png
-og:image: /sims/tipping-points/tipping-points.png
-twitter:image: /sims/tipping-points/tipping-points.png
+image: sims/tipping-points/tipping-points.png
+og:image: sims/tipping-points/tipping-points.png
+twitter:image: sims/tipping-points/tipping-points.png
 social:
    cards: false
 quality_score: 85

@@ -1,9 +1,9 @@
 ---
 title: Environmental Justice Mapping Tool
 description: Interactive p5.js MicroSim where students correlate pollution sources, income levels, health outcomes, and green space across a fictional city to identify patterns of environmental injustice.
-image: /sims/ej-mapping/ej-mapping.png
-og:image: /sims/ej-mapping/ej-mapping.png
-twitter:image: /sims/ej-mapping/ej-mapping.png
+image: sims/ej-mapping/ej-mapping.png
+og:image: sims/ej-mapping/ej-mapping.png
+twitter:image: sims/ej-mapping/ej-mapping.png
 social:
    cards: false
 quality_score: 83

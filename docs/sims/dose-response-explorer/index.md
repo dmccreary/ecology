@@ -1,9 +1,9 @@
 ---
 title: Interactive Dose-Response Curve Explorer
 description: Interactive p5.js MicroSim for exploring dose-response curves, LD50 values, threshold effects, and toxicological principles with multiple substances.
-image: /sims/dose-response-explorer/dose-response-explorer.png
-og:image: /sims/dose-response-explorer/dose-response-explorer.png
-twitter:image: /sims/dose-response-explorer/dose-response-explorer.png
+image: sims/dose-response-explorer/dose-response-explorer.png
+og:image: sims/dose-response-explorer/dose-response-explorer.png
+twitter:image: sims/dose-response-explorer/dose-response-explorer.png
 social:
    cards: false
 quality_score: 79

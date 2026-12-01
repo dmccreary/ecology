@@ -1,9 +1,9 @@
 ---
 title: Coevolution Arms Race
 description: Generation-by-generation simulation showing how reciprocal selection pressures drive trait escalation between predator and prey populations with adjustable mutation and selection parameters.
-image: /sims/coevolution/coevolution.png
-og:image: /sims/coevolution/coevolution.png
-twitter:image: /sims/coevolution/coevolution.png
+image: sims/coevolution/coevolution.png
+og:image: sims/coevolution/coevolution.png
+twitter:image: sims/coevolution/coevolution.png
 social:
    cards: false
 quality_score: 82

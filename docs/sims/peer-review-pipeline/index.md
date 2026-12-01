@@ -1,9 +1,9 @@
 ---
 title: Science's Quality Control Pipeline
 description: Interactive vis-network flowchart showing the journey of a research finding from initial question through peer review, publication, replication, and scientific consensus.
-image: /sims/peer-review-pipeline/peer-review-pipeline.png
-og:image: /sims/peer-review-pipeline/peer-review-pipeline.png
-twitter:image: /sims/peer-review-pipeline/peer-review-pipeline.png
+image: sims/peer-review-pipeline/peer-review-pipeline.png
+og:image: sims/peer-review-pipeline/peer-review-pipeline.png
+twitter:image: sims/peer-review-pipeline/peer-review-pipeline.png
 social:
    cards: false
 quality_score: 76

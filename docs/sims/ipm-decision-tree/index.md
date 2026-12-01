@@ -1,9 +1,9 @@
 ---
 title: Integrated Pest Management Decision Flowchart
 description: Interactive vis-network decision tree that walks students through the IPM hierarchy of pest control strategies for three real-world crop scenarios.
-image: /sims/ipm-decision-tree/ipm-decision-tree.png
-og:image: /sims/ipm-decision-tree/ipm-decision-tree.png
-twitter:image: /sims/ipm-decision-tree/ipm-decision-tree.png
+image: sims/ipm-decision-tree/ipm-decision-tree.png
+og:image: sims/ipm-decision-tree/ipm-decision-tree.png
+twitter:image: sims/ipm-decision-tree/ipm-decision-tree.png
 social:
    cards: false
 quality_score: 78

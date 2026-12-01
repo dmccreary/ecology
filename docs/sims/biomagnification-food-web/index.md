@@ -1,9 +1,9 @@
 ---
 title: Biomagnification Through a Food Web
 description: Compare pollutant concentrations across trophic levels and see why top predators are most affected.
-image: /sims/biomagnification-food-web/biomagnification-food-web.png
-og:image: /sims/biomagnification-food-web/biomagnification-food-web.png
-twitter:image: /sims/biomagnification-food-web/biomagnification-food-web.png
+image: sims/biomagnification-food-web/biomagnification-food-web.png
+og:image: sims/biomagnification-food-web/biomagnification-food-web.png
+twitter:image: sims/biomagnification-food-web/biomagnification-food-web.png
 social:
    cards: false
 quality_score: 81

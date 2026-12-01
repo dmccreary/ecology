@@ -1,9 +1,9 @@
 ---
 title: Predator-Prey Population Dynamics
 description: Interactive p5.js MicroSim modeling Lotka-Volterra predator-prey oscillations with an animated meadow and real-time population graphs.
-image: /sims/predator-prey/predator-prey.png
-og:image: /sims/predator-prey/predator-prey.png
-twitter:image: /sims/predator-prey/predator-prey.png
+image: sims/predator-prey/predator-prey.png
+og:image: sims/predator-prey/predator-prey.png
+twitter:image: sims/predator-prey/predator-prey.png
 social:
    cards: false
 quality_score: 82

@@ -1,9 +1,9 @@
 ---
 title: The Woman Who Planted Millions — Wangari Maathai
 description: A graphic-novel story of how a Kenyan biologist fought deforestation with seedlings and solidarity, empowering thousands of women, restoring watersheds, and winning the Nobel Peace Prize.
-image: /stories/wangari-maathai/cover.png
-og:image: /stories/wangari-maathai/cover.png
-twitter:image: /stories/wangari-maathai/cover.png
+image: stories/wangari-maathai/cover.png
+og:image: stories/wangari-maathai/cover.png
+twitter:image: stories/wangari-maathai/cover.png
 social:
    cards: false
 ---

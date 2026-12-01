@@ -1,9 +1,9 @@
 ---
 title: Thinking Like a Mountain — Aldo Leopold
 description: A graphic-novel story of how a young wolf-killer became the father of wildlife ecology, learning the hard way that humans cannot manage ecosystems they do not understand.
-image: /stories/aldo-leopold/cover.png
-og:image: /stories/aldo-leopold/cover.png
-twitter:image: /stories/aldo-leopold/cover.png
+image: stories/aldo-leopold/cover.png
+og:image: stories/aldo-leopold/cover.png
+twitter:image: stories/aldo-leopold/cover.png
 social:
    cards: false
 ---

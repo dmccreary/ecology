@@ -1,9 +1,9 @@
 ---
 title: The Nitrogen Cycle
 description: Interactive p5.js step-through animation tracing nitrogen through fixation, nitrification, assimilation, decomposition, and denitrification with labeled organisms at each stage.
-image: /sims/nitrogen-cycle/nitrogen-cycle.png
-og:image: /sims/nitrogen-cycle/nitrogen-cycle.png
-twitter:image: /sims/nitrogen-cycle/nitrogen-cycle.png
+image: sims/nitrogen-cycle/nitrogen-cycle.png
+og:image: sims/nitrogen-cycle/nitrogen-cycle.png
+twitter:image: sims/nitrogen-cycle/nitrogen-cycle.png
 social:
    cards: false
 quality_score: 83

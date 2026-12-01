@@ -1,9 +1,9 @@
 ---
 title: Pollutant Pathways Map
 description: Interactive p5.js landscape cross-section where students trace how different pollutants move through environmental pathways from source to receptor.
-image: /sims/pollutant-pathways-map/pollutant-pathways-map.png
-og:image: /sims/pollutant-pathways-map/pollutant-pathways-map.png
-twitter:image: /sims/pollutant-pathways-map/pollutant-pathways-map.png
+image: sims/pollutant-pathways-map/pollutant-pathways-map.png
+og:image: sims/pollutant-pathways-map/pollutant-pathways-map.png
+twitter:image: sims/pollutant-pathways-map/pollutant-pathways-map.png
 social:
    cards: false
 quality_score: 80

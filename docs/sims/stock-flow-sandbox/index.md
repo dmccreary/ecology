@@ -1,9 +1,9 @@
 ---
 title: Interactive Stock and Flow Sandbox
 description: Hands-on simulation where students manipulate inflow and outflow rates to explore accumulation, depletion, and dynamic equilibrium in ecological systems.
-image: /sims/stock-flow-sandbox/stock-flow-sandbox.png
-og:image: /sims/stock-flow-sandbox/stock-flow-sandbox.png
-twitter:image: /sims/stock-flow-sandbox/stock-flow-sandbox.png
+image: sims/stock-flow-sandbox/stock-flow-sandbox.png
+og:image: sims/stock-flow-sandbox/stock-flow-sandbox.png
+twitter:image: sims/stock-flow-sandbox/stock-flow-sandbox.png
 social:
    cards: false
 quality_score: 82

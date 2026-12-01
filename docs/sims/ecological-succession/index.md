@@ -1,9 +1,9 @@
 ---
 title: Ecological Succession Timeline
 description: Interactive p5.js MicroSim for ecological succession timeline.
-image: /sims/ecological-succession/ecological-succession.png
-og:image: /sims/ecological-succession/ecological-succession.png
-twitter:image: /sims/ecological-succession/ecological-succession.png
+image: sims/ecological-succession/ecological-succession.png
+og:image: sims/ecological-succession/ecological-succession.png
+twitter:image: sims/ecological-succession/ecological-succession.png
 social:
    cards: false
 quality_score: 0

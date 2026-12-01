@@ -1,9 +1,9 @@
 ---
 title: Conservation Policy Timeline
 description: Interactive scrollable timeline showing the evolution of conservation policy from 1960 to 2030, color-coded by policy type with expandable details on provisions, threats addressed, and effectiveness.
-image: /sims/conservation-timeline/conservation-timeline.png
-og:image: /sims/conservation-timeline/conservation-timeline.png
-twitter:image: /sims/conservation-timeline/conservation-timeline.png
+image: sims/conservation-timeline/conservation-timeline.png
+og:image: sims/conservation-timeline/conservation-timeline.png
+twitter:image: sims/conservation-timeline/conservation-timeline.png
 social:
    cards: false
 quality_score: 75

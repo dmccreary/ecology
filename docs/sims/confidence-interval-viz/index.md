@@ -1,9 +1,9 @@
 ---
 title: Confidence Interval Visualizer
 description: Interactive p5.js simulation where students draw repeated samples from a fish population to build intuition about confidence intervals, margin of error, and sample size effects.
-image: /sims/confidence-interval-viz/confidence-interval-viz.png
-og:image: /sims/confidence-interval-viz/confidence-interval-viz.png
-twitter:image: /sims/confidence-interval-viz/confidence-interval-viz.png
+image: sims/confidence-interval-viz/confidence-interval-viz.png
+og:image: sims/confidence-interval-viz/confidence-interval-viz.png
+twitter:image: sims/confidence-interval-viz/confidence-interval-viz.png
 social:
    cards: false
 quality_score: 79

@@ -1,9 +1,9 @@
 ---
 title: Global Wind and Convection Cell Model
 description: Explore Earth's atmospheric circulation with animated convection cells, wind patterns, and Coriolis effect toggle.
-image: /sims/global-winds/global-winds.png
-og:image: /sims/global-winds/global-winds.png
-twitter:image: /sims/global-winds/global-winds.png
+image: sims/global-winds/global-winds.png
+og:image: sims/global-winds/global-winds.png
+twitter:image: sims/global-winds/global-winds.png
 social:
    cards: false
 quality_score: 79

@@ -1,9 +1,9 @@
 ---
 title: World Biome Map
 description: Classify and locate the seven major terrestrial biomes on an interactive world map with hover details.
-image: /sims/biome-world-map/biome-world-map.png
-og:image: /sims/biome-world-map/biome-world-map.png
-twitter:image: /sims/biome-world-map/biome-world-map.png
+image: sims/biome-world-map/biome-world-map.png
+og:image: sims/biome-world-map/biome-world-map.png
+twitter:image: sims/biome-world-map/biome-world-map.png
 social:
    cards: false
 quality_score: 80

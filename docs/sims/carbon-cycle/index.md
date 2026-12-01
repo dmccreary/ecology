@@ -1,9 +1,9 @@
 ---
 title: The Carbon Cycle
 description: Interactive p5.js simulation showing carbon fluxes between atmosphere, ocean, terrestrial biosphere, and lithosphere with adjustable fossil fuel, deforestation, and ocean temperature parameters.
-image: /sims/carbon-cycle/carbon-cycle.png
-og:image: /sims/carbon-cycle/carbon-cycle.png
-twitter:image: /sims/carbon-cycle/carbon-cycle.png
+image: sims/carbon-cycle/carbon-cycle.png
+og:image: sims/carbon-cycle/carbon-cycle.png
+twitter:image: sims/carbon-cycle/carbon-cycle.png
 social:
    cards: false
 quality_score: 82

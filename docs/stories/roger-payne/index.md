@@ -1,9 +1,9 @@
 ---
 title: The Song That Saved the Whales - Roger Payne
 description: A graphic-novel story of how a bioacoustician discovered that humpback whales sing complex, evolving songs — and how a single album transformed whales from industrial commodities into fellow beings worthy of protection.
-image: /stories/roger-payne/cover.png
-og:image: /stories/roger-payne/cover.png
-twitter:image: /stories/roger-payne/cover.png
+image: stories/roger-payne/cover.png
+og:image: stories/roger-payne/cover.png
+twitter:image: stories/roger-payne/cover.png
 social:
    cards: false
 ---

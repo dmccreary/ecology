@@ -1,9 +1,9 @@
 ---
 title: Ecological Succession Timeline
 description: Animated timeline comparing primary and secondary succession, showing landscape changes, soil development, and biodiversity over time.
-image: /sims/succession-timeline/succession-timeline.png
-og:image: /sims/succession-timeline/succession-timeline.png
-twitter:image: /sims/succession-timeline/succession-timeline.png
+image: sims/succession-timeline/succession-timeline.png
+og:image: sims/succession-timeline/succession-timeline.png
+twitter:image: sims/succession-timeline/succession-timeline.png
 social:
    cards: false
 quality_score: 83

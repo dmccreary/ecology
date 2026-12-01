@@ -1,9 +1,9 @@
 ---
 title: Global Energy Mix Scenario Explorer
 description: Interactive p5.js simulation where students design an energy portfolio by adjusting sliders for 8 energy sources and observe real-time sustainability metrics.
-image: /sims/energy-mix-explorer/energy-mix-explorer.png
-og:image: /sims/energy-mix-explorer/energy-mix-explorer.png
-twitter:image: /sims/energy-mix-explorer/energy-mix-explorer.png
+image: sims/energy-mix-explorer/energy-mix-explorer.png
+og:image: sims/energy-mix-explorer/energy-mix-explorer.png
+twitter:image: sims/energy-mix-explorer/energy-mix-explorer.png
 social:
    cards: false
 quality_score: 83

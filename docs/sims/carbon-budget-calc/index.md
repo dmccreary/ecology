@@ -1,9 +1,9 @@
 ---
 title: Ecosystem Carbon Budget Calculator
 description: Calculate GPP, NPP, and NEP for different ecosystems and determine carbon sink or source status.
-image: /sims/carbon-budget-calc/carbon-budget-calc.png
-og:image: /sims/carbon-budget-calc/carbon-budget-calc.png
-twitter:image: /sims/carbon-budget-calc/carbon-budget-calc.png
+image: sims/carbon-budget-calc/carbon-budget-calc.png
+og:image: sims/carbon-budget-calc/carbon-budget-calc.png
+twitter:image: sims/carbon-budget-calc/carbon-budget-calc.png
 social:
    cards: false
 quality_score: 83

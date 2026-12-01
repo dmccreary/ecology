@@ -1,9 +1,9 @@
 ---
 title: Tolerance Range Explorer
 description: Interactive bell curves showing specialist and generalist species tolerance ranges across environmental gradients, with draggable condition markers and zone highlighting.
-image: /sims/tolerance-range/tolerance-range.png
-og:image: /sims/tolerance-range/tolerance-range.png
-twitter:image: /sims/tolerance-range/tolerance-range.png
+image: sims/tolerance-range/tolerance-range.png
+og:image: sims/tolerance-range/tolerance-range.png
+twitter:image: sims/tolerance-range/tolerance-range.png
 social:
    cards: false
 quality_score: 79

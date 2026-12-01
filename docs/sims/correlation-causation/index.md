@@ -1,9 +1,9 @@
 ---
 title: Correlation vs. Causation Challenge
 description: Interactive quiz-style MicroSim where students classify relationships between correlated environmental variables as causal, reverse causal, confounded, or truly causal.
-image: /sims/correlation-causation/correlation-causation.png
-og:image: /sims/correlation-causation/correlation-causation.png
-twitter:image: /sims/correlation-causation/correlation-causation.png
+image: sims/correlation-causation/correlation-causation.png
+og:image: sims/correlation-causation/correlation-causation.png
+twitter:image: sims/correlation-causation/correlation-causation.png
 social:
    cards: false
 quality_score: 80

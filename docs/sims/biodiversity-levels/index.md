@@ -1,9 +1,9 @@
 ---
 title: Biodiversity Levels Pyramid
 description: Classify the three levels of biodiversity -- genetic, species, and ecosystem -- with interactive examples.
-image: /sims/biodiversity-levels/biodiversity-levels.png
-og:image: /sims/biodiversity-levels/biodiversity-levels.png
-twitter:image: /sims/biodiversity-levels/biodiversity-levels.png
+image: sims/biodiversity-levels/biodiversity-levels.png
+og:image: sims/biodiversity-levels/biodiversity-levels.png
+twitter:image: sims/biodiversity-levels/biodiversity-levels.png
 social:
    cards: false
 quality_score: 80

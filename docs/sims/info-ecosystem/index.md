@@ -1,9 +1,9 @@
 ---
 title: Information Ecosystem Flow
 description: Trace how environmental claims flow from scientific sources through media and algorithms, identifying where distortion occurs at each stage.
-image: /sims/info-ecosystem/info-ecosystem.png
-og:image: /sims/info-ecosystem/info-ecosystem.png
-twitter:image: /sims/info-ecosystem/info-ecosystem.png
+image: sims/info-ecosystem/info-ecosystem.png
+og:image: sims/info-ecosystem/info-ecosystem.png
+twitter:image: sims/info-ecosystem/info-ecosystem.png
 social:
    cards: false
 quality_score: 76

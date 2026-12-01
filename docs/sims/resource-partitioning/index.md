@@ -1,9 +1,9 @@
 ---
 title: Resource Partitioning in Warblers
 description: Interactive p5.js MicroSim showing how five warbler species partition foraging zones on a conifer tree to reduce interspecific competition.
-image: /sims/resource-partitioning/resource-partitioning.png
-og:image: /sims/resource-partitioning/resource-partitioning.png
-twitter:image: /sims/resource-partitioning/resource-partitioning.png
+image: sims/resource-partitioning/resource-partitioning.png
+og:image: sims/resource-partitioning/resource-partitioning.png
+twitter:image: sims/resource-partitioning/resource-partitioning.png
 social:
    cards: false
 quality_score: 80

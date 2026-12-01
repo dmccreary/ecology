@@ -1,9 +1,9 @@
 ---
 title: The Miracle That Became a Warning - Paul Hermann Muller
 description: A graphic-novel story of how a Swiss chemist's Nobel Prize-winning discovery saved millions of lives from malaria — then devastated ecosystems through bioaccumulation, revealing why systems thinking demands we always ask "what happens next?"
-image: /stories/paul-muller/cover.png
-og:image: /stories/paul-muller/cover.png
-twitter:image: /stories/paul-muller/cover.png
+image: stories/paul-muller/cover.png
+og:image: stories/paul-muller/cover.png
+twitter:image: stories/paul-muller/cover.png
 social:
    cards: false
 ---

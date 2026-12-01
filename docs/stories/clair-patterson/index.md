@@ -1,9 +1,9 @@
 ---
 title: The Man Who Counted Lead - Clair Patterson
 description: A graphic-novel story of how a geochemist trying to date the age of the Earth discovered that leaded gasoline had poisoned the entire planet — and spent twenty years fighting the industry that profited from it.
-image: /stories/clair-patterson/cover.png
-og:image: /stories/clair-patterson/cover.png
-twitter:image: /stories/clair-patterson/cover.png
+image: stories/clair-patterson/cover.png
+og:image: stories/clair-patterson/cover.png
+twitter:image: stories/clair-patterson/cover.png
 social:
    cards: false
 ---

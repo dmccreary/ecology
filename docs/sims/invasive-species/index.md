@@ -1,9 +1,9 @@
 ---
 title: Invasive Species Impact Network
 description: Introduce invasive species into a native food web and watch cascade effects ripple through the ecosystem over simulated time steps.
-image: /sims/invasive-species/invasive-species.png
-og:image: /sims/invasive-species/invasive-species.png
-twitter:image: /sims/invasive-species/invasive-species.png
+image: sims/invasive-species/invasive-species.png
+og:image: sims/invasive-species/invasive-species.png
+twitter:image: sims/invasive-species/invasive-species.png
 social:
    cards: false
 quality_score: 81

@@ -1,9 +1,9 @@
 ---
 title: Ecosystem Services Web
 description: Interactive vis-network diagram showing the four categories of ecosystem services with interconnections and a "Remove Service" mode to explore cascading effects.
-image: /sims/ecosystem-services-web/ecosystem-services-web.png
-og:image: /sims/ecosystem-services-web/ecosystem-services-web.png
-twitter:image: /sims/ecosystem-services-web/ecosystem-services-web.png
+image: sims/ecosystem-services-web/ecosystem-services-web.png
+og:image: sims/ecosystem-services-web/ecosystem-services-web.png
+twitter:image: sims/ecosystem-services-web/ecosystem-services-web.png
 social:
    cards: false
 quality_score: 82

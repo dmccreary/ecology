@@ -1,9 +1,9 @@
 ---
 title: Complete Ecosystem Energy Budget
 description: Interactive p5.js MicroSim where students construct and balance a complete ecosystem energy budget, tracing energy from solar input through GPP, NPP, and NEP.
-image: /sims/ecosystem-energy-budget/ecosystem-energy-budget.png
-og:image: /sims/ecosystem-energy-budget/ecosystem-energy-budget.png
-twitter:image: /sims/ecosystem-energy-budget/ecosystem-energy-budget.png
+image: sims/ecosystem-energy-budget/ecosystem-energy-budget.png
+og:image: sims/ecosystem-energy-budget/ecosystem-energy-budget.png
+twitter:image: sims/ecosystem-energy-budget/ecosystem-energy-budget.png
 social:
    cards: false
 quality_score: 85

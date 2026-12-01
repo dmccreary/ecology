@@ -1,9 +1,9 @@
 ---
 title: Her Deepness — Sylvia Earle and the Ocean Frontier
 description: A graphic-novel story of how a fearless marine biologist became the voice of the deep ocean, setting depth records, leading underwater expeditions, and fighting to protect the vast blue heart of our planet.
-image: /stories/sylvia-earle/cover.png
-og:image: /stories/sylvia-earle/cover.png
-twitter:image: /stories/sylvia-earle/cover.png
+image: stories/sylvia-earle/cover.png
+og:image: stories/sylvia-earle/cover.png
+twitter:image: stories/sylvia-earle/cover.png
 social:
    cards: false
 ---

@@ -1,9 +1,9 @@
 ---
 title: Biome Connections Network
 description: Assess how material and energy flows connect different biomes across the planet using a network graph.
-image: /sims/biome-connections/biome-connections.png
-og:image: /sims/biome-connections/biome-connections.png
-twitter:image: /sims/biome-connections/biome-connections.png
+image: sims/biome-connections/biome-connections.png
+og:image: sims/biome-connections/biome-connections.png
+twitter:image: sims/biome-connections/biome-connections.png
 social:
    cards: false
 quality_score: 81

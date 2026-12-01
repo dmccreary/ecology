@@ -1,9 +1,9 @@
 ---
 title: Feedback Loop Explorer
 description: Interactive p5.js split-screen simulation comparing reinforcing and balancing feedback loops with animated causal diagrams and real-time graphs across ecological scenarios.
-image: /sims/feedback-loop-explorer/feedback-loop-explorer.png
-og:image: /sims/feedback-loop-explorer/feedback-loop-explorer.png
-twitter:image: /sims/feedback-loop-explorer/feedback-loop-explorer.png
+image: sims/feedback-loop-explorer/feedback-loop-explorer.png
+og:image: sims/feedback-loop-explorer/feedback-loop-explorer.png
+twitter:image: sims/feedback-loop-explorer/feedback-loop-explorer.png
 social:
    cards: false
 quality_score: 82

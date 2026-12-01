@@ -1,9 +1,9 @@
 ---
 title: Biogeochemical Cycles Dashboard
 description: Interactive p5.js MicroSim for biogeochemical cycles dashboard.
-image: /sims/biogeochemical-cycles/biogeochemical-cycles.png
-og:image: /sims/biogeochemical-cycles/biogeochemical-cycles.png
-twitter:image: /sims/biogeochemical-cycles/biogeochemical-cycles.png
+image: sims/biogeochemical-cycles/biogeochemical-cycles.png
+og:image: sims/biogeochemical-cycles/biogeochemical-cycles.png
+twitter:image: sims/biogeochemical-cycles/biogeochemical-cycles.png
 social:
    cards: false
 quality_score: 0

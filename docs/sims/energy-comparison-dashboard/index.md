@@ -1,9 +1,9 @@
 ---
 title: Energy Source Comparison Dashboard
 description: Interactive Chart.js radar chart comparing 8 energy sources across multiple dimensions including EROI, emissions, land use, reliability, cost, and scalability.
-image: /sims/energy-comparison-dashboard/energy-comparison-dashboard.png
-og:image: /sims/energy-comparison-dashboard/energy-comparison-dashboard.png
-twitter:image: /sims/energy-comparison-dashboard/energy-comparison-dashboard.png
+image: sims/energy-comparison-dashboard/energy-comparison-dashboard.png
+og:image: sims/energy-comparison-dashboard/energy-comparison-dashboard.png
+twitter:image: sims/energy-comparison-dashboard/energy-comparison-dashboard.png
 social:
    cards: false
 quality_score: 80

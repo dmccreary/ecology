@@ -1,9 +1,9 @@
 ---
 title: Population Growth Simulator
 description: Interactive p5.js MicroSim modeling exponential and logistic population growth with adjustable parameters for initial population, growth rate, and carrying capacity.
-image: /sims/population-growth/population-growth.png
-og:image: /sims/population-growth/population-growth.png
-twitter:image: /sims/population-growth/population-growth.png
+image: sims/population-growth/population-growth.png
+og:image: sims/population-growth/population-growth.png
+twitter:image: sims/population-growth/population-growth.png
 social:
    cards: false
 quality_score: 80

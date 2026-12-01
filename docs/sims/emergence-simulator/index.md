@@ -1,9 +1,9 @@
 ---
 title: Emergence Simulator
 description: Interactive p5.js flocking simulation demonstrating how complex system-level patterns emerge from simple individual rules using the boids algorithm.
-image: /sims/emergence-simulator/emergence-simulator.png
-og:image: /sims/emergence-simulator/emergence-simulator.png
-twitter:image: /sims/emergence-simulator/emergence-simulator.png
+image: sims/emergence-simulator/emergence-simulator.png
+og:image: sims/emergence-simulator/emergence-simulator.png
+twitter:image: sims/emergence-simulator/emergence-simulator.png
 social:
    cards: false
 quality_score: 78

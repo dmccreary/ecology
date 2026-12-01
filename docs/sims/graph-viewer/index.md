@@ -1,9 +1,11 @@
 ---
 title: Learning Graph Viewer
 description: Interactive vis-network viewer for exploring the ecology course learning graph, with search, category filtering, and prerequisite navigation.
-image: /sims/graph-viewer/graph-viewer.png
-og:image: /sims/graph-viewer/graph-viewer.png
-twitter:image: /sims/graph-viewer/graph-viewer.png
+image: sims/graph-viewer/graph-viewer.png
+og:image: sims/graph-viewer/graph-viewer.png
+twitter:image: sims/graph-viewer/graph-viewer.png
+social:
+   cards: false
 hide:
    toc
 quality_score: 75

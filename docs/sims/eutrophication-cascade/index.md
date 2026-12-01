@@ -1,9 +1,9 @@
 ---
 title: Eutrophication Cascade
 description: Interactive p5.js simulation where students adjust nitrogen and phosphorus inputs and observe cascading effects from algal bloom to dead zone formation in a lake ecosystem.
-image: /sims/eutrophication-cascade/eutrophication-cascade.png
-og:image: /sims/eutrophication-cascade/eutrophication-cascade.png
-twitter:image: /sims/eutrophication-cascade/eutrophication-cascade.png
+image: sims/eutrophication-cascade/eutrophication-cascade.png
+og:image: sims/eutrophication-cascade/eutrophication-cascade.png
+twitter:image: sims/eutrophication-cascade/eutrophication-cascade.png
 social:
    cards: false
 quality_score: 84

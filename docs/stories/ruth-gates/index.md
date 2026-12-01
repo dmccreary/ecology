@@ -1,9 +1,9 @@
 ---
 title: The Coral Whisperer - Ruth Gates
 description: A graphic-novel story of how a British-born marine biologist pioneered assisted evolution to breed heat-tolerant corals, offering hope for reefs in a warming ocean.
-image: /stories/ruth-gates/cover.png
-og:image: /stories/ruth-gates/cover.png
-twitter:image: /stories/ruth-gates/cover.png
+image: stories/ruth-gates/cover.png
+og:image: stories/ruth-gates/cover.png
+twitter:image: stories/ruth-gates/cover.png
 social:
    cards: false
 ---

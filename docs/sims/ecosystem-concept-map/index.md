@@ -1,9 +1,9 @@
 ---
 title: Ecosystem Concept Map
 description: Interactive vis-network concept map showing 20 foundational ecology concepts as nodes with relationship edges, supporting analysis of how ecological ideas interconnect.
-image: /sims/ecosystem-concept-map/ecosystem-concept-map.png
-og:image: /sims/ecosystem-concept-map/ecosystem-concept-map.png
-twitter:image: /sims/ecosystem-concept-map/ecosystem-concept-map.png
+image: sims/ecosystem-concept-map/ecosystem-concept-map.png
+og:image: sims/ecosystem-concept-map/ecosystem-concept-map.png
+twitter:image: sims/ecosystem-concept-map/ecosystem-concept-map.png
 social:
    cards: false
 quality_score: 84

@@ -221,6 +221,12 @@ nav:
 
 theme:
   name: material
+  # `variant: classic` tells Zensical to render the Material-for-MkDocs look;
+  # mkdocs-material itself ignores this key (harmless under the old builder).
+  variant: classic
+  # overrides/main.html extends base.html's extrahead block for the social
+  # preview meta tags (replaces the old hooks/plugins/social_override.py).
+  custom_dir: overrides
   # We are using the neutral mascot pose as our
   logo: img/mascot/neutral.png
   favicon: img/favicon.ico
@@ -265,7 +271,7 @@ plugins:
       caption_position: bottom
 
 hooks:
-  - plugins/social_override.py
+  - hooks/mkdocs_serve_warning.py
 
 markdown_extensions:
   - md_in_html
@@ -287,10 +293,6 @@ extra_javascript:
   - js/extra.js
   - js/mathjax-config.js
   - https://unpkg.com/mathjax@3/es5/tex-chtml.js
-
-watch:
-  - docs
-  - mkdocs.yml
 
 copyright: Copyright &copy; 2025 Dan McCreary. Licensed under <a href="license/">CC BY-NC-SA 4.0</a> for non-commercial use.
 

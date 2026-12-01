@@ -1,9 +1,9 @@
 ---
 title: Waste Management Decision Flowchart
 description: Interactive decision tree using vis-network where students navigate waste management choices, comparing environmental impact scores for each pathway.
-image: /sims/waste-management-flow/waste-management-flow.png
-og:image: /sims/waste-management-flow/waste-management-flow.png
-twitter:image: /sims/waste-management-flow/waste-management-flow.png
+image: sims/waste-management-flow/waste-management-flow.png
+og:image: sims/waste-management-flow/waste-management-flow.png
+twitter:image: sims/waste-management-flow/waste-management-flow.png
 social:
    cards: false
 quality_score: 76

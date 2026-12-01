@@ -1,9 +1,9 @@
 ---
 title: Ecosystem Components Interactive Explorer
 description: Interactive p5.js drag-and-sort activity where students classify 16 ecosystem components as biotic or abiotic factors and explore their interactions.
-image: /sims/ecosystem-components-explorer/ecosystem-components-explorer.png
-og:image: /sims/ecosystem-components-explorer/ecosystem-components-explorer.png
-twitter:image: /sims/ecosystem-components-explorer/ecosystem-components-explorer.png
+image: sims/ecosystem-components-explorer/ecosystem-components-explorer.png
+og:image: sims/ecosystem-components-explorer/ecosystem-components-explorer.png
+twitter:image: sims/ecosystem-components-explorer/ecosystem-components-explorer.png
 social:
    cards: false
 quality_score: 81

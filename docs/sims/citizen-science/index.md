@@ -1,9 +1,9 @@
 ---
 title: Citizen Science Project Finder
 description: Interactive tool helping students discover and select citizen science projects based on their interests, location, and available resources through filters and a personality quiz.
-image: /sims/citizen-science/citizen-science.png
-og:image: /sims/citizen-science/citizen-science.png
-twitter:image: /sims/citizen-science/citizen-science.png
+image: sims/citizen-science/citizen-science.png
+og:image: sims/citizen-science/citizen-science.png
+twitter:image: sims/citizen-science/citizen-science.png
 social:
    cards: false
 quality_score: 75

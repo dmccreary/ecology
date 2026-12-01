@@ -1,9 +1,9 @@
 ---
 title: Renewable vs. Nonrenewable Energy Flow
 description: Interactive vis-network diagram comparing renewable and nonrenewable energy pathways from original source to end use, showing that all energy traces back to a few fundamental sources.
-image: /sims/energy-flow-comparison/energy-flow-comparison.png
-og:image: /sims/energy-flow-comparison/energy-flow-comparison.png
-twitter:image: /sims/energy-flow-comparison/energy-flow-comparison.png
+image: sims/energy-flow-comparison/energy-flow-comparison.png
+og:image: sims/energy-flow-comparison/energy-flow-comparison.png
+twitter:image: sims/energy-flow-comparison/energy-flow-comparison.png
 social:
    cards: false
 quality_score: 75

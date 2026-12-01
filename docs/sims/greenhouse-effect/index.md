@@ -1,9 +1,9 @@
 ---
 title: Greenhouse Effect Energy Balance
 description: Adjust CO2 and methane concentrations to see how greenhouse gases trap infrared radiation and raise Earth's surface temperature.
-image: /sims/greenhouse-effect/greenhouse-effect.png
-og:image: /sims/greenhouse-effect/greenhouse-effect.png
-twitter:image: /sims/greenhouse-effect/greenhouse-effect.png
+image: sims/greenhouse-effect/greenhouse-effect.png
+og:image: sims/greenhouse-effect/greenhouse-effect.png
+twitter:image: sims/greenhouse-effect/greenhouse-effect.png
 social:
    cards: false
 quality_score: 82

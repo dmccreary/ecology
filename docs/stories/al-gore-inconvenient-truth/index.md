@@ -1,9 +1,9 @@
 ---
 title: An Inconvenient Truth - Al Gore's Climate Documentary
 description: A graphic-novel story of how a former vice president turned a PowerPoint slideshow into an Academy Award-winning documentary that transformed climate change into both a global wake-up call and a polarizing political flashpoint.
-image: /stories/al-gore-inconvenient-truth/cover.png
-og:image: /stories/al-gore-inconvenient-truth/cover.png
-twitter:image: /stories/al-gore-inconvenient-truth/cover.png
+image: stories/al-gore-inconvenient-truth/cover.png
+og:image: stories/al-gore-inconvenient-truth/cover.png
+twitter:image: stories/al-gore-inconvenient-truth/cover.png
 social:
    cards: false
 ---

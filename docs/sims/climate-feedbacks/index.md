@@ -1,9 +1,9 @@
 ---
 title: Climate Feedback Loops
 description: Interactive vis-network causal loop diagram showing how positive feedback loops in the climate system -- ice-albedo, permafrost methane, and water vapor -- amplify global warming.
-image: /sims/climate-feedbacks/climate-feedbacks.png
-og:image: /sims/climate-feedbacks/climate-feedbacks.png
-twitter:image: /sims/climate-feedbacks/climate-feedbacks.png
+image: sims/climate-feedbacks/climate-feedbacks.png
+og:image: sims/climate-feedbacks/climate-feedbacks.png
+twitter:image: sims/climate-feedbacks/climate-feedbacks.png
 social:
    cards: false
 quality_score: 80

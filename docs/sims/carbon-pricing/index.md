@@ -1,9 +1,9 @@
 ---
 title: Carbon Pricing Comparison
 description: Side-by-side simulation comparing carbon tax and cap-and-trade mechanisms, allowing students to adjust policy parameters and observe long-term emissions outcomes.
-image: /sims/carbon-pricing/carbon-pricing.png
-og:image: /sims/carbon-pricing/carbon-pricing.png
-twitter:image: /sims/carbon-pricing/carbon-pricing.png
+image: sims/carbon-pricing/carbon-pricing.png
+og:image: sims/carbon-pricing/carbon-pricing.png
+twitter:image: sims/carbon-pricing/carbon-pricing.png
 social:
    cards: false
 quality_score: 78

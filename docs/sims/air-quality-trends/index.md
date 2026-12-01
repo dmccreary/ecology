@@ -1,9 +1,9 @@
 ---
 title: U.S. Air Quality Trends Dashboard
 description: Assess Clean Air Act effectiveness by analyzing emission trends for six criteria pollutants alongside GDP.
-image: /sims/air-quality-trends/air-quality-trends.png
-og:image: /sims/air-quality-trends/air-quality-trends.png
-twitter:image: /sims/air-quality-trends/air-quality-trends.png
+image: sims/air-quality-trends/air-quality-trends.png
+og:image: sims/air-quality-trends/air-quality-trends.png
+twitter:image: sims/air-quality-trends/air-quality-trends.png
 social:
    cards: false
 quality_score: 78

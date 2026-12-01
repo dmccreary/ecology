@@ -1,9 +1,9 @@
 ---
 title: Source Credibility Evaluator
 description: Interactive tool where students evaluate environmental science claims by rating source expertise, evidence quality, transparency, and consistency.
-image: /sims/source-credibility/source-credibility.png
-og:image: /sims/source-credibility/source-credibility.png
-twitter:image: /sims/source-credibility/source-credibility.png
+image: sims/source-credibility/source-credibility.png
+og:image: sims/source-credibility/source-credibility.png
+twitter:image: sims/source-credibility/source-credibility.png
 social:
    cards: false
 quality_score: 80

@@ -1,9 +1,9 @@
 ---
 title: Rain Shadow Effect Visualizer
 description: Interactive p5.js MicroSim demonstrating how mountain ranges create wet and dry climate zones through adiabatic cooling and warming.
-image: /sims/rain-shadow/rain-shadow.png
-og:image: /sims/rain-shadow/rain-shadow.png
-twitter:image: /sims/rain-shadow/rain-shadow.png
+image: sims/rain-shadow/rain-shadow.png
+og:image: sims/rain-shadow/rain-shadow.png
+twitter:image: sims/rain-shadow/rain-shadow.png
 social:
    cards: false
 quality_score: 82

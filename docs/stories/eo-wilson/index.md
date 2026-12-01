@@ -1,9 +1,9 @@
 ---
 title: The Ant Man Who Tried to Save the World — E.O. Wilson
 description: A graphic-novel story of how a boy who loved ants became the greatest champion of biodiversity on Earth — from myrmecology to island biogeography to the Half-Earth proposal.
-image: /stories/eo-wilson/cover.png
-og:image: /stories/eo-wilson/cover.png
-twitter:image: /stories/eo-wilson/cover.png
+image: stories/eo-wilson/cover.png
+og:image: stories/eo-wilson/cover.png
+twitter:image: stories/eo-wilson/cover.png
 social:
    cards: false
 ---

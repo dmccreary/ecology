@@ -1,9 +1,9 @@
 ---
 title: Energy Pyramid Simulator
 description: Interactive p5.js pyramid visualization where students calculate energy available at each trophic level by adjusting producer input and transfer efficiency.
-image: /sims/energy-pyramid/energy-pyramid.png
-og:image: /sims/energy-pyramid/energy-pyramid.png
-twitter:image: /sims/energy-pyramid/energy-pyramid.png
+image: sims/energy-pyramid/energy-pyramid.png
+og:image: sims/energy-pyramid/energy-pyramid.png
+twitter:image: sims/energy-pyramid/energy-pyramid.png
 social:
    cards: false
 quality_score: 81
