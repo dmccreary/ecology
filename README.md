@@ -2,6 +2,7 @@
 
 [![MkDocs](https://img.shields.io/badge/Made%20with-MkDocs-526CFE?logo=materialformkdocs)](https://www.mkdocs.org/)
 [![Material for MkDocs](https://img.shields.io/badge/Material%20for%20MkDocs-526CFE?logo=materialformkdocs)](https://squidfunk.github.io/mkdocs-material/)
+[![Zensical](https://img.shields.io/badge/Also%20builds%20with-Zensical-1a1a2e)](https://zensical.org)
 [![GitHub Pages](https://img.shields.io/badge/View%20on-GitHub%20Pages-blue?logo=github)](https://dmccreary.github.io/ecology/)
 [![GitHub](https://img.shields.io/badge/GitHub-dmccreary%2Fecology-blue?logo=github)](https://github.com/dmccreary/ecology)
 [![Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-DA7857?logo=anthropic)](https://claude.ai/code)
@@ -16,7 +17,7 @@ Visit the interactive textbook at: [https://dmccreary.github.io/ecology/](https:
 
 ## Overview
 
-This is an interactive, AI-generated intelligent textbook on **Ecology** designed for high school students (grades 9-12) and introductory college courses. Built using MkDocs with the Material theme, it incorporates learning graphs, concept dependencies, 85 interactive MicroSims (p5.js simulations), graphic novel stories of famous ecologists, and AI-assisted content generation.
+This is an interactive, AI-generated intelligent textbook on **Ecology** designed for high school students (grades 9-12) and introductory college courses. Built using MkDocs with the Material theme (it also builds with [Zensical](https://zensical.org), the Rust-based successor to MkDocs from the same team), it incorporates learning graphs, concept dependencies, 85 interactive MicroSims (p5.js simulations), graphic novel stories of famous ecologists, and AI-assisted content generation.
 
 The textbook follows Bloom's Taxonomy (2001 revision) for learning outcomes and uses a concept dependency graph of 380 concepts to ensure proper prerequisite sequencing. Every chapter emphasizes **systems thinking** — understanding how ecosystems function as interconnected webs of relationships, feedback loops, and emergent behaviors. The content is designed to be positive, energetic, and fun, guided by **Bailey the Beaver**, the textbook's learning mascot who helps students see that "Everything's connected!"
 
@@ -54,6 +55,7 @@ This project uses MkDocs with the Material theme:
 pip install mkdocs
 pip install mkdocs-material
 pip install mkdocs-glightbox
+pip install zensical   # the Rust-based successor to MkDocs
 ```
 
 ### Build and Serve Locally
@@ -62,12 +64,14 @@ Build the site:
 
 ```bash
 mkdocs build
+zensical build -s
 ```
 
 Serve locally for development (with live reload):
 
 ```bash
 mkdocs serve
+zensical serve
 ```
 
 Open your browser to [http://localhost:8000](http://localhost:8000)
@@ -177,6 +181,7 @@ This project is built on the shoulders of giants in the open source community:
 
 - **[MkDocs](https://www.mkdocs.org/)** — Static site generator optimized for project documentation
 - **[Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)** — Beautiful, responsive theme with powerful features
+- **[Zensical](https://zensical.org)** — the Rust-based successor to MkDocs, built by the Material for MkDocs team, which this project also builds with
 - **[p5.js](https://p5js.org/)** — Creative coding library powering 85 interactive MicroSims
 - **[vis-network](https://visjs.org/)** — Network visualization library for learning graph exploration
 - **[MathJax](https://www.mathjax.org/)** — Beautiful math rendering in the browser
